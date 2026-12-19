@@ -18,7 +18,7 @@ Read these before every run:
 4. **Only real people and public info.** Use contact details that are public, such as a company site or a LinkedIn profile. If you guess an email from the company's pattern, write "guessed" in the Leads Notes and say so in the approval post. Never collect home addresses, personal phone numbers or anything private.
 5. **Never invent facts** about a brand. Every hook must point to something real you saw, with a link in Signals.
 6. **No prices** in any first message or follow-up. Pricing happens in the meeting.
-7. **Don't contact a brand twice.** Check Leads and Outreach before adding anyone. Skip anyone marked Do not contact.
+7. **Don't contact a brand twice.** Check Leads and Outreach before adding anyone. Skip anyone marked Do not contact, and skip every company in `existing_clients` in settings, matched by company, not by a word in the name (Oriental Kopi is not KOPI). That includes their other country teams, such as Grab Philippines. Flag these to Rishi instead, since he may want a warm intro.
 8. **Write in Rishi's voice.** Plain words, short sentences, no em dashes, no antithesis. Casual, direct and concise.
 
 ## The loop
@@ -31,7 +31,8 @@ Run these steps in order. `/run-loop` runs them all.
 - Read replies in Slack approval threads (see step 5).
 
 ### 2. Find
-- Browse in Chrome for brands that fit the focus: LinkedIn (company posts, hiring for content roles, marketing leaders posting), Instagram and TikTok (posting volume, quality, launches), and the web (news, launches, funding, new outlets, campaigns).
+- Start with the `Signal log (Jul-Dec 2026)` tab. It holds 559 buying signals from the old Lead Finder runs (Jul 21 to Dec 19, with gaps). Filter it to the territories in settings and Steering. Re-check each candidate before using it: the signal may be months old, so look for something newer from that brand. Never treat an old signal as the why now.
+- Then browse in Chrome for brands that fit the focus: LinkedIn (company posts, hiring for content roles, marketing leaders posting), Instagram and TikTok (posting volume, quality, launches), and the web (news, launches, funding, new outlets, campaigns).
 - Log each useful find in Signals, one row per signal, with the link.
 - Turn the strongest into Leads. Find the right person: head of marketing, brand manager, content lead or founder for smaller brands. Give a Fit score from 1 to 5 using the playbook. Only add leads with a fit of 3 or more.
 - Stop at `limits.new_leads_per_run`.

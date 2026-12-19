@@ -10,6 +10,9 @@ Add a point for each:
 
 Only contact brands scoring 3 or more.
 
+## Where to look first
+The old signal log is 54% India and leans toward big global brands. Our sweet spot is Malaysian and SEA brands where we can reach the marketing head directly: local F&B, FMCG, banks, telcos and retail, plus foreign brands opening their first stores in Malaysia. Skip global HQ appointments unless the person runs SEA.
+
 ## Good buying signals
 - New product, menu, outlet or market launch coming up
 - Festive dates ahead: CNY, Raya, Deepavali, Christmas, 11.11, 12.12

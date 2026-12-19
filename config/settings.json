@@ -6,7 +6,26 @@
   "slack_channel": "#lead-generation",
   "slack_channel_id": "C0CTYQ1VCF5",
   "deck_link": "https://tabspace.ai/intro",
-  "default_territories": ["Malaysia"],
+  "default_territories": [
+    "Malaysia",
+    "Singapore",
+    "Indonesia"
+  ],
+  "existing_clients": [
+    "Gamuda Tech",
+    "Grab",
+    "CARSOME",
+    "Sprite (via Berakar Komunikasi)",
+    "Berakar Komunikasi",
+    "Tisha's Food",
+    "Kantin Lab",
+    "EcoWorld",
+    "Digital Realty (via KOPI agency)",
+    "KOPI (agency partner, not Oriental Kopi)",
+    "All That Matters",
+    "Indian Chamber",
+    "SME Centre"
+  ],
   "limits": {
     "new_leads_per_run": 5,
     "pages_per_site_per_run": 15,

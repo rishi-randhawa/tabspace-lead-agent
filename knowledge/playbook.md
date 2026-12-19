@@ -97,7 +97,7 @@ Rules for a buying group:
 - Under 100 words for email, under 60 for LinkedIn.
 - Line 1: the why now, about them, not us.
 - Line 2 to 3: the hook idea.
-- Then one line on TabSpace.
+- Then one line on TabSpace, with the one proof point from `knowledge/tabspace.md` that fits this lead best.
 - End with the question: would they like a free content pack built for their brand, walked through in a 30-minute call?
 - Email includes the deck link on its own line: "Our intro deck, if useful: {deck_link}"
 - Subject lines: short, lowercase-ish, about them. Example: "an idea for your jan launch".
@@ -113,11 +113,11 @@ Saw the new menu drop is coming in January. Congrats.
 
 One idea: a 15-second Reel for each new item, where the dish builds itself layer by layer. Easy to run as a weekly series through the launch.
 
-We're TabSpace. We make AI video for brands, quick and at a fraction of usual production cost.
+We're TabSpace, an AI production studio. We recently helped CARSOME put out 90+ videos in 3 months at 60% lower cost.
 
 Would a free content pack built for the launch be useful? Happy to walk you through it in 30 minutes.
 
-Our intro deck, if useful: https://tabspace.ai/intro
+Our intro deck, if useful: {deck_link}
 
 Rishi
 

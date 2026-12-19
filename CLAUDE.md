@@ -32,7 +32,8 @@ Run these steps in order. `/run-loop` runs them all.
 
 ### 2. Find
 - **Search fresh every run.** Look for signals from the last 7 days only. Use web search for news (launches, new outlets, campaigns, funding, marketing hires), then Chrome for LinkedIn (company posts, content hiring, marketing leaders posting), Instagram and TikTok (posting volume, quality, launches). The sources in the playbook are starting points, not limits.
-- **Balance the markets.** Work only in the `markets` listed in settings. Count Leads by Country over `market_balance.lookback_days`. Search the market with the fewest leads first, and spread each run's new leads: no more than `market_balance.max_new_leads_per_market_per_run` from one market, unless a Steering row says to focus on it. Steering always wins over balance. Show the count per market in the end-of-run summary.
+- **Cast a wide net, keep regions even.** We sell everywhere. The five core `regions` in settings are Southeast Asia, North America, Europe, Middle East and Australasia. Map each lead's Country to its region. Count Leads by region over `region_balance.lookback_days`, search the region with the fewest leads first, and add no more than `region_balance.max_new_leads_per_region_per_run` from one region per run. Within a region, rotate countries too, so one country doesn't take over. A strong lead outside the five regions (East Asia, South Asia, Latin America, Africa) is fine when `other_markets_allowed` is true. Steering always wins over balance. Show the count per region in the end-of-run summary.
+- **Fit the message to the market.** Write in English unless Rishi says otherwise. Use local spellings (US vs UK), local seasons and holidays (Thanksgiving, Black Friday, Ramadan and Eid, Christmas, CNY, summer in Australasia) and the brand's own market context in the hook. Be clear we deliver remotely, since our work is AI-made and needs no local crew.
 - **The `Signal log (Jul-Dec 2026)` tab is history, not a source.** Don't pick leads from it. Use it only to check whether a brand was already spotted, and to give context if a brand you found fresh also shows up there.
 - Log each useful find in Signals, one row per signal, with the link.
 - Turn the strongest into Leads. Find the right person: head of marketing, brand manager, content lead or founder for smaller brands. Give a Fit score from 1 to 5 using the playbook. Only add leads with a fit of 3 or more.
@@ -63,7 +64,7 @@ Check each `Waiting for approval` row. A draft is approved if Rishi replies in i
 - Once a week (or when Rishi asks), look at Results and add short, specific notes to `knowledge/learnings.md`: which hooks, categories, roles and channels get replies. Use them in step 3.
 
 ### End of run
-Post one short summary in Slack: new leads by market, drafts waiting, drafts in Gmail, replies, meetings booked, anything blocked.
+Post one short summary in Slack: new leads by region, drafts waiting, drafts in Gmail, replies, meetings booked, anything blocked.
 
 ## The sheet
 

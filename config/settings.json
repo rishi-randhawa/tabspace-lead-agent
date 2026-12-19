@@ -6,18 +6,51 @@
   "slack_channel": "#lead-generation",
   "slack_channel_id": "C0CTYQ1VCF5",
   "deck_link": "https://tabspace.ai/intro",
-  "markets": [
-    "Malaysia",
-    "Singapore",
-    "Indonesia",
-    "Thailand",
-    "Philippines",
-    "Vietnam",
-    "India"
-  ],
-  "market_balance": {
+  "regions": {
+    "Southeast Asia": [
+      "Malaysia",
+      "Singapore",
+      "Indonesia",
+      "Thailand",
+      "Philippines",
+      "Vietnam",
+      "Brunei",
+      "Cambodia",
+      "Myanmar",
+      "Laos"
+    ],
+    "North America": [
+      "United States",
+      "Canada"
+    ],
+    "Europe": [
+      "United Kingdom",
+      "Ireland",
+      "Germany",
+      "France",
+      "Netherlands",
+      "Spain",
+      "Italy",
+      "Nordics",
+      "rest of Europe"
+    ],
+    "Middle East": [
+      "UAE",
+      "Saudi Arabia",
+      "Qatar",
+      "Kuwait",
+      "Bahrain",
+      "Oman"
+    ],
+    "Australasia": [
+      "Australia",
+      "New Zealand"
+    ]
+  },
+  "other_markets_allowed": true,
+  "region_balance": {
     "lookback_days": 30,
-    "max_new_leads_per_market_per_run": 2
+    "max_new_leads_per_region_per_run": 2
   },
   "existing_clients": [
     "Gamuda Tech",

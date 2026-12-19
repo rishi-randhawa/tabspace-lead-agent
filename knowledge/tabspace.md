@@ -9,6 +9,7 @@ TabSpace makes AI video and content for marketers and production houses, at a fr
 - Static social posts, ad copy and captions
 - Content in English, Bahasa Malaysia and Chinese
 - Fast turnaround and high volume, so brands can post more often without a bigger team
+- We work with brands anywhere. The work is AI-made, so no local crew or travel is needed. Meetings happen on video calls across time zones.
 
 ## What we don't do
 - We don't film on site. Our content is AI-made. Real footage goes in only when the client supplies it.

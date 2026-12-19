@@ -5,17 +5,21 @@ Add a point for each:
 1. They post video often, or clearly want to (3+ posts a week, or hiring for content).
 2. There's a reason to act now: a launch, a new outlet, a campaign, a festive season, new funding.
 3. Their current content looks costly to make, or low in quality for the brand's size.
-4. They're in a territory or category Rishi has marked Active in Steering.
+4. They're in a region, country or category Rishi has marked Active in Steering.
 5. We can reach a real decision maker.
 
 Only contact brands scoring 3 or more.
 
 ## Who to look for
-Our sweet spot is brands where we can reach the person who owns content in that market: local F&B, FMCG, banks, telcos, retail and consumer apps, plus foreign brands opening their first stores in a market. Skip global HQ hires unless the person runs one of our markets. Keep markets even; the old Lead Finder log was 54% India, which is the pattern to avoid.
+Our sweet spot is brands where we can reach the person who owns content in that market: local F&B, FMCG, banks, telcos, retail and consumer apps, plus foreign brands opening their first stores in a market. Skip global HQ hires unless the person runs one of our markets. Keep regions even; the old Lead Finder log was 54% India, which is the pattern to avoid. Mid-size brands are often a better bet than giants: they need volume, have lean teams, and the marketing head reads their own inbox.
 
-## Where to search (starting points)
-- Regional trade press: Marketing-Interactive, MARKETECH APAC, Campaign Brief Asia, Inside Retail Asia, Campaign Asia
-- Local business news for each market (for example The Star and The Edge for Malaysia, The Straits Times for Singapore, Kontan and Bisnis for Indonesia)
+## Where to search (starting points, by region)
+- Southeast Asia: Marketing-Interactive, MARKETECH APAC, Campaign Brief Asia, Inside Retail Asia, Campaign Asia, plus local business news (The Star, The Edge, The Straits Times, Kontan, Bangkok Post, BusinessWorld, VnExpress)
+- North America: Adweek, Ad Age, Marketing Dive, Retail Dive, Restaurant Business, Modern Retail
+- Europe: Campaign UK, The Drum, Marketing Week, Retail Gazette, Horizont, Stratégies
+- Middle East: Campaign Middle East, Communicate, Gulf Business, Arabian Business, Zawya
+- Australasia: Mumbrella, Campaign Brief, B&T, Mi3, Inside Retail Australia, StopPress (NZ)
+- Everywhere: press-release wires (PR Newswire, Business Wire, GlobeNewswire) and funding news (TechCrunch, Crunchbase news, DealStreetAsia, Sifted, MAGNiTT)
 - LinkedIn: "head of marketing" plus "joined" or "new role" in the market, and jobs for content creators or video editors
 - Instagram and TikTok: brands launching menus, outlets or products, and brands posting a lot of video with thin production
 - Mall and property news for new store openings

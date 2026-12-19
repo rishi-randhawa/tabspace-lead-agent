@@ -18,7 +18,6 @@ The agent never sends anything. Emails land in Gmail drafts. LinkedIn DMs and wa
 2. Make sure these are connected: Slack, Google Sheets, Google Drive, Gmail, Claude in Chrome.
 3. Log in to LinkedIn, Instagram and TikTok in Chrome.
 4. Deck, booking and showreel links are set in `config/settings.json`. Add the outreach domain there once it is agreed.
-5. Fill in proof points in `knowledge/tabspace.md` once you're happy to name clients.
 
 ## Using it
 - `/run-loop` runs a full pass. Add a focus if you like: `/run-loop Penang F&B, CNY launches`

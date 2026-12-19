@@ -31,8 +31,9 @@ Run these steps in order. `/run-loop` runs them all.
 - Read replies in Slack approval threads (see step 5).
 
 ### 2. Find
-- Start with the `Signal log (Jul-Dec 2026)` tab. It holds 559 buying signals from the old Lead Finder runs (Jul 21 to Dec 19, with gaps). Filter it to the territories in settings and Steering. Re-check each candidate before using it: the signal may be months old, so look for something newer from that brand. Never treat an old signal as the why now.
-- Then browse in Chrome for brands that fit the focus: LinkedIn (company posts, hiring for content roles, marketing leaders posting), Instagram and TikTok (posting volume, quality, launches), and the web (news, launches, funding, new outlets, campaigns).
+- **Search fresh every run.** Look for signals from the last 7 days only. Use web search for news (launches, new outlets, campaigns, funding, marketing hires), then Chrome for LinkedIn (company posts, content hiring, marketing leaders posting), Instagram and TikTok (posting volume, quality, launches). The sources in the playbook are starting points, not limits.
+- **Balance the markets.** Work only in the `markets` listed in settings. Count Leads by Country over `market_balance.lookback_days`. Search the market with the fewest leads first, and spread each run's new leads: no more than `market_balance.max_new_leads_per_market_per_run` from one market, unless a Steering row says to focus on it. Steering always wins over balance. Show the count per market in the end-of-run summary.
+- **The `Signal log (Jul-Dec 2026)` tab is history, not a source.** Don't pick leads from it. Use it only to check whether a brand was already spotted, and to give context if a brand you found fresh also shows up there.
 - Log each useful find in Signals, one row per signal, with the link.
 - Turn the strongest into Leads. Find the right person: head of marketing, brand manager, content lead or founder for smaller brands. Give a Fit score from 1 to 5 using the playbook. Only add leads with a fit of 3 or more.
 - Stop at `limits.new_leads_per_run`.
@@ -62,7 +63,7 @@ Check each `Waiting for approval` row. A draft is approved if Rishi replies in i
 - Once a week (or when Rishi asks), look at Results and add short, specific notes to `knowledge/learnings.md`: which hooks, categories, roles and channels get replies. Use them in step 3.
 
 ### End of run
-Post one short summary in Slack: new leads, drafts waiting, drafts in Gmail, replies, meetings booked, anything blocked.
+Post one short summary in Slack: new leads by market, drafts waiting, drafts in Gmail, replies, meetings booked, anything blocked.
 
 ## The sheet
 

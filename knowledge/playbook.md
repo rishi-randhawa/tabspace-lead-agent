@@ -10,8 +10,15 @@ Add a point for each:
 
 Only contact brands scoring 3 or more.
 
-## Where to look first
-The old signal log is 54% India and leans toward big global brands. Our sweet spot is Malaysian and SEA brands where we can reach the marketing head directly: local F&B, FMCG, banks, telcos and retail, plus foreign brands opening their first stores in Malaysia. Skip global HQ appointments unless the person runs SEA.
+## Who to look for
+Our sweet spot is brands where we can reach the person who owns content in that market: local F&B, FMCG, banks, telcos, retail and consumer apps, plus foreign brands opening their first stores in a market. Skip global HQ hires unless the person runs one of our markets. Keep markets even; the old Lead Finder log was 54% India, which is the pattern to avoid.
+
+## Where to search (starting points)
+- Regional trade press: Marketing-Interactive, MARKETECH APAC, Campaign Brief Asia, Inside Retail Asia, Campaign Asia
+- Local business news for each market (for example The Star and The Edge for Malaysia, The Straits Times for Singapore, Kontan and Bisnis for Indonesia)
+- LinkedIn: "head of marketing" plus "joined" or "new role" in the market, and jobs for content creators or video editors
+- Instagram and TikTok: brands launching menus, outlets or products, and brands posting a lot of video with thin production
+- Mall and property news for new store openings
 
 ## Good buying signals
 - New product, menu, outlet or market launch coming up

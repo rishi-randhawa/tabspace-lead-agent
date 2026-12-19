@@ -48,10 +48,6 @@
     ]
   },
   "other_markets_allowed": true,
-  "region_balance": {
-    "lookback_days": 30,
-    "max_new_leads_per_region_per_run": 2
-  },
   "existing_clients": [
     "Gamuda Tech",
     "Grab",
@@ -68,10 +64,24 @@
     "SME Centre"
   ],
   "limits": {
-    "new_leads_per_run": 5,
-    "pages_per_site_per_run": 15,
+    "max_contacts_per_company": 4,
+    "days_between_contacts_same_company": 3,
+    "pages_per_run": {
+      "linkedin": 40,
+      "instagram": 60,
+      "tiktok": 60,
+      "other_web": 300
+    },
     "seconds_between_pages": 8,
     "follow_up_after_days": 4,
     "max_follow_ups": 2
+  },
+  "region_balance": {
+    "lookback_days": 30
+  },
+  "scoring": {
+    "min_company_score": 50,
+    "top_company_score": 75,
+    "min_contact_score": 40
   }
 }

@@ -7,7 +7,7 @@ The agent never sends anything. Emails land in Gmail drafts. LinkedIn DMs and wa
 ## What's in here
 - `CLAUDE.md`: the agent's instructions and the loop
 - `knowledge/tabspace.md`: what we sell, what we never promise
-- `knowledge/playbook.md`: fit score, hooks, channel choice, message rules, examples
+- `knowledge/playbook.md`: company and contact scoring, pitches by role, hooks, channel choice, message rules, examples
 - `knowledge/learnings.md`: what's working, updated by the agent
 - `config/settings.json`: sheet, Slack channel, deck link, limits
 - `.claude/commands/`: `/run-loop` and `/check-approvals`

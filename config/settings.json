@@ -1,0 +1,17 @@
+{
+  "sender_name": "Rishi",
+  "sender_email": "rishi@tabspace.ai",
+  "sheet_id": "1-8ieJEO9aJS5nFyA8YU3QxlNKjjXfFsW3hQ1z5SZYbU",
+  "sheet_url": "https://docs.google.com/spreadsheets/d/1-8ieJEO9aJS5nFyA8YU3QxlNKjjXfFsW3hQ1z5SZYbU/edit",
+  "slack_channel": "#lead-generation",
+  "slack_channel_id": "C0CTYQ1VCF5",
+  "deck_link": "https://tabspace.ai/intro",
+  "default_territories": ["Malaysia"],
+  "limits": {
+    "new_leads_per_run": 5,
+    "pages_per_site_per_run": 15,
+    "seconds_between_pages": 8,
+    "follow_up_after_days": 4,
+    "max_follow_ups": 2
+  }
+}

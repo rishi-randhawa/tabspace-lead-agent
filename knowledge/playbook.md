@@ -1,30 +1,44 @@
 # Outreach playbook
 
 ## Company score (0 to 100)
-Score each company on five parts. Add them up.
+Score each company on six parts. Add them up.
 
 | Part | Points | What earns full points |
 |---|---|---|
-| Why now | 0 to 30 | A fresh, specific trigger in the last 7 days: launch, new outlet or market, campaign, funding, new marketing head. 30 for a dated event in the next 60 days, 15 for a general push, 0 if nothing new. |
-| Video need | 0 to 25 | They post video often or clearly want to: 3+ videos a week, many products or markets to cover, hiring for content or video roles, the same ad running for weeks. |
-| Fit for us | 0 to 20 | Mid-size or growing brand in a category we do well (F&B, FMCG, retail, beauty, finance, telco, apps, travel, property). Content looks costly to make or thin for the brand's size. |
-| Reachability | 0 to 15 | We can find real named people in the marketing team with a work email or an active LinkedIn. |
+| Why now | 0 to 25 | A fresh, specific trigger in the last 7 days: launch, new outlet or market, campaign, funding, new marketing head. 25 for a dated event in the next 60 days, 12 for a general push, 0 if nothing new. |
+| Industry conversion | 0 to 20 | How likely this industry is to buy from us. Use the industry tiers below. |
+| Video need | 0 to 20 | They post video often or clearly want to: 3+ videos a week, many products or markets to cover, hiring for content or video roles, the same ad running for weeks. Add the full 20 if they already use AI content or outsource video, since they've shown they'll pay for it. |
+| Size and fit | 0 to 15 | Mid-size or growing brand with a marketing team of 3 to 30. Content looks costly to make or thin for the brand's size. Giants with global agency rosters score low. |
+| Reachability | 0 to 10 | We can find real named people in the marketing team with a work email or an active LinkedIn. |
 | Steering match | 0 to 10 | Matches an Active Steering row (region, country, category or brand). 10 for High priority, 5 for Medium. |
 
 Add companies scoring 50 or more. 75 or more is a top lead: say so in Slack.
 
+## Industry tiers
+These start as our best guess, based on who has bought from us so far (property, auto marketplaces, ride hailing, FMCG drinks, F&B, data centres via an agency). The agent updates them from real results (see Learn in CLAUDE.md).
+
+| Tier | Points | Industries | Why |
+|---|---|---|---|
+| A | 20 | Agencies and production houses, F&B and QSR, FMCG, beauty and personal care, retail and ecommerce, property developers, auto and auto marketplaces, consumer apps | High content volume, fast sign-off, we've won here |
+| B | 13 | Telco, travel and hospitality, fashion and footwear, education, B2B tech and data centres, sports and entertainment | Good need, longer approvals or a tighter brand guard |
+| C | 6 | Banking, insurance and fintech, healthcare and pharma, alcohol, government and public bodies | Heavy compliance and slow legal review |
+| D | 0 | Gambling, tobacco and vaping, crypto trading, adult | Skip. Ad rules and brand risk. |
+
+Agencies and production houses are buyers too: they resell our work to their clients. Pitch them on capacity and margin, not on one brand idea.
+
 ## Contact score (0 to 100)
-Score each person. Add the parts up.
+Score each person. Add the parts up. Write the breakdown in Score notes, for example "Decision 25, Video 15, LinkedIn 20, Timing 15, Reach 8, Warm 0".
 
 | Part | Points | What earns full points |
 |---|---|---|
-| Decision power | 0 to 30 | Signs off on content spend. CMO, Marketing Director, Head of Marketing or founder at a small brand: 30. Marketing or brand manager: 20. Content, social or creative lead: 15. Executive or coordinator: 5. |
-| Closeness to video | 0 to 25 | Owns content, social, video, brand campaigns or ecommerce creative: 25. General marketing: 15. Trade, PR or events only: 5. |
-| Timing | 0 to 20 | New in role (first 90 days): 20. Posting about a launch or a content problem in the last 30 days: 15. Active on LinkedIn this month: 10. Quiet: 0. |
-| Reachability | 0 to 15 | Verified work email: 15. Email from the company pattern (guessed): 8. LinkedIn only: 6. |
+| Decision power | 0 to 25 | Signs off on content spend. CMO, Marketing Director, Head of Marketing, agency MD or founder at a small brand: 25. Marketing or brand manager: 17. Content, social or creative lead: 12. Executive or coordinator: 4. |
+| Closeness to video | 0 to 20 | Owns content, social, video, brand campaigns or ecommerce creative: 20. General marketing: 12. Trade, PR or events only: 4. |
+| LinkedIn activity | 0 to 20 | Posted, commented or reshared in the last 14 days: 20. Last 30 days: 14. Last 90 days: 7. No activity, or no profile: 0. Active people read their DMs and respond to content ideas. |
+| Timing | 0 to 15 | New in role (first 90 days): 15. Posting about a launch or a content problem in the last 30 days: 10. Otherwise 0. |
+| Reachability | 0 to 10 | Verified work email: 10. Email from the company pattern (guessed): 5. LinkedIn only: 4. |
 | Warm path | 0 to 10 | A mutual connection with Rishi, a shared event, or a past touch with TabSpace: 10. |
 
-Add contacts scoring 40 or more.
+Add contacts scoring 40 or more. Record when they were last active on LinkedIn in the Contacts tab.
 
 **Priority** = Company score × Contact score ÷ 100. Sort the Slack posts by it.
 
@@ -58,7 +72,7 @@ One idea, specific to this brand, tied to the why now. It should be easy to pict
 
 ## Channel choice
 - **Email:** first choice when we have a work email. Best for marketing heads at mid to large brands.
-- **LinkedIn DM:** when there's no email, or the person is active on LinkedIn. Keep it shorter than email.
+- **LinkedIn DM:** when there's no email, or the person was active on LinkedIn in the last 30 days. Keep it shorter than email. If they haven't been active in 90 days, use email or a warm intro instead.
 - **Warm intro:** when Rishi has a mutual connection who knows them well. Draft a short note to the mutual asking for the intro, plus a two-line blurb they can forward.
 
 ## Buying group: one idea, different pitches

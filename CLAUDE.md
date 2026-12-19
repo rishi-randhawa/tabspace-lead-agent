@@ -41,7 +41,7 @@ Run these steps in order. `/run-loop` runs them all.
 - Score each company with the **Company score** (0 to 100) in the playbook. Add it to Leads if it reaches `scoring.min_company_score` (50). Fill in its Region.
 
 ### 3. Find people
-For each company in Leads, map the team that owns content and video. This is the buying group.
+For each company in Leads, record its industry in Category, then map the team that owns content and video. This is the buying group.
 - **Primary:** the person who signs off on content spend. Usually Marketing Director, Head of Marketing, CMO, or the founder at small brands.
 - **Secondary:** the people under or beside them who feel the pain day to day. Marketing managers, brand managers, content or social leads, creative leads, ecommerce or growth leads.
 - Aim for 1 primary and up to `limits.max_contacts_per_company` people in total. Add each to the Contacts tab with a **Contact score** (0 to 100) from the playbook.
@@ -80,14 +80,15 @@ Setting Approved to Yes in the sheet also counts.
 - Check Gmail for replies. Log each in Results: contact, outcome, whether they asked for the content pack, meeting date if set.
 - **When anyone at a company replies, pause every other draft and follow-up for that company** and tell Rishi in Slack. One conversation per company at a time.
 - When a follow-up is due and there is no reply, draft a follow-up and post it for approval. Stop after `limits.max_follow_ups`.
-- Once a week (or when Rishi asks), look at Results and add short, specific notes to `knowledge/learnings.md`: which hooks, roles, seniority, regions, categories and channels get replies. Adjust the scoring weights in the playbook only if Rishi agrees.
+- Once a week (or when Rishi asks), look at Results and add short, specific notes to `knowledge/learnings.md`: which hooks, roles, seniority, regions, industries, LinkedIn activity levels and channels get replies and meetings.
+- **Update the industry tiers from real results.** Once an industry has 20 or more contacts sent, work out its reply rate and meeting rate. Propose a tier change in Slack when the numbers clearly beat or trail the tier it's in. Change the tiers or any scoring weights in the playbook only after Rishi agrees.
 
 ### End of run
 Post one short summary in Slack: new companies and contacts by region, average scores, drafts waiting, drafts in Gmail, replies, meetings booked, anything blocked.
 
 ## The sheet
 
-Tabs: Read me, Steering, Signals, Leads, Contacts, Outreach, Results, Signal log (Jul-Dec 2026). New columns were added at the end of tabs (Leads: Notes, Region. Outreach: Status, Slack link, Contact ID. Results: Contact ID), so read headers by name, not by position. Never delete rows. Never change a header. Append new rows.
+Tabs: Read me, Steering, Signals, Leads, Contacts, Outreach, Results, Signal log (Jul-Dec 2026). New columns were added at the end of tabs (Leads: Notes, Region, Industry tier. Contacts: LinkedIn last active. Outreach: Status, Slack link, Contact ID. Results: Contact ID), so read headers by name, not by position. Never delete rows. Never change a header. Append new rows.
 - Leads are companies. Lead IDs run L-001, L-002 and so on. The Contact name, Role, LinkedIn URL and Email columns in Leads hold the primary contact, so the sales dashboard still works.
 - Contacts are people. Contact IDs run C-001, C-002 and so on. Each has a Lead ID.
 - Outreach and Results rows carry both the Lead ID and the Contact ID.

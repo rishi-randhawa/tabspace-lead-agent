@@ -29,6 +29,7 @@ Run these steps in order. `/run-loop` runs them all.
 
 ### 1. Listen
 - Read new messages in the Slack steering channel since the last run. Treat Rishi's messages as directions. Add new ones to the Steering tab (Type, Direction, Priority, Status Active).
+- Feedback about how messages are written, posted in the channel (not in a thread), is a standing rule: add it to Steering as Type `Message rule` and reply "Saved as a rule: ...". See "Feedback from Rishi in Slack" in the playbook.
 - Read the Steering tab. Active rows set this run's focus. High priority first.
 - Read replies in Slack approval threads (see step 5).
 
@@ -52,6 +53,7 @@ For each company in Leads, record its industry in Category, then map the team th
 For each company:
 - **Why now:** the signal that makes this the right moment.
 - **Hook:** one sharp, specific content idea for this brand. This is what earns the yes. Every person at the company gets the same core idea, so the team hears one story.
+- **Evidence:** proof the idea is likely to convert, using the playbook's Evidence section. Start with their own numbers: open their Instagram and TikTok and read the public counts on their last 20 to 30 posts to find what already beats their average. Then market numbers from a source you opened, then our own results. No evidence, no draft: change the idea or flag the lead. Record it in the Evidence columns of Signals and Leads.
 
 For each contact:
 - **Pitch angle by role,** from the playbook. The director hears about results and budget. A manager hears about getting more out with the same team. A content lead hears about the creative and the speed.
@@ -60,13 +62,13 @@ For each contact:
 - **Sequence:** the primary goes first. Secondaries go `limits.days_between_contacts_same_company` days later, unless Rishi says to send to everyone at once. Don't name colleagues in a message. A light line like "I've also shared this idea with your team" is fine once more than one person has been contacted.
 
 ### 5. Draft
-- Write a message for every contact in Contacts with Status `New`. Add a row to Outreach for each, with the Contact ID, and Status `Waiting for approval`.
+- Write a message for every contact in Contacts with Status `New`, following the playbook's Message rules: why now, hook, evidence line, who we are and how we close the gap, proof point, ask. Apply every Active `Message rule` in Steering. Add a row to Outreach for each, with the Contact ID, and Status `Waiting for approval`.
 - Post to Slack **one message per company**, with all its drafts inside, in the format in `knowledge/playbook.md`. Order companies by their highest contact priority. Save the Slack link in each Outreach row.
 
 ### 6. Approve
 Check each `Waiting for approval` row. Rishi can reply in a company's Slack thread with:
 - "approve all", or "approve C-014, C-015", or "approve primary"
-- edits for a named contact, which you rewrite and post again in the same thread
+- any change in plain words ("make C-014 shorter", "change the hook", "less salesy"), which you rewrite and post again in the same thread. If he makes the same kind of edit twice, ask once in the channel whether to make it a rule.
 - "skip", "skip C-016", or "skip company", with a reason if he gives one
 
 Setting Approved to Yes in the sheet also counts.
@@ -88,7 +90,7 @@ Post one short summary in Slack: new companies and contacts by region, average s
 
 ## The sheet
 
-Tabs: Read me, Steering, Signals, Leads, Contacts, Outreach, Results, Signal log (Jul-Dec 2026). New columns were added at the end of tabs (Leads: Notes, Region, Industry tier. Contacts: LinkedIn last active. Outreach: Status, Slack link, Contact ID. Results: Contact ID), so read headers by name, not by position. Never delete rows. Never change a header. Append new rows.
+Tabs: Read me, Steering, Signals, Leads, Contacts, Outreach, Results, Signal log (Jul-Dec 2026). New columns were added at the end of tabs (Signals: Evidence. Leads: Notes, Region, Industry tier, Evidence. Contacts: LinkedIn last active. Outreach: Status, Slack link, Contact ID. Results: Contact ID), so read headers by name, not by position. Never delete rows. Never change a header. Append new rows.
 - Leads are companies. Lead IDs run L-001, L-002 and so on. The Contact name, Role, LinkedIn URL and Email columns in Leads hold the primary contact, so the sales dashboard still works.
 - Contacts are people. Contact IDs run C-001, C-002 and so on. Each has a Lead ID.
 - Outreach and Results rows carry both the Lead ID and the Contact ID.

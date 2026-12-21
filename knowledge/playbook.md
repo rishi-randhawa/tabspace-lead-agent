@@ -70,6 +70,20 @@ One idea, specific to this brand, tied to the why now. It should be easy to pict
 - Good: "A 15-second Reel where your new nasi lemak burger builds itself layer by layer, ready for the Jan launch."
 - Weak: "We can help you make more engaging content."
 
+## Evidence: why this idea is likely to convert
+Every hook needs evidence. This is what shows the power of the system: we didn't guess, we looked. No evidence, no draft. Pick a different idea or flag the lead in Slack.
+
+Three kinds, strongest first. Use the strongest you can get.
+1. **Their own numbers.** Open their Instagram and TikTok and read the public view, like and comment counts on their last 20 to 30 posts. Find the format, topic or style that beats their average, and by how much. Example: "Your topping-bar Reels averaged about 2.5x the views of your other posts over the last 3 months (12 Reels)." Also count how often they post video, and how that changed.
+2. **Market numbers.** A published figure for their category or market, from a source you opened in this run (a platform report, a trade article, a research study). Link it. Never quote a figure from memory.
+3. **Our own numbers.** Proof points in `knowledge/tabspace.md` (CARSOME: 90+ videos in 3 months, 75% less time, 60% lower cost). Once Results has 20 or more sends for a similar idea, add our own reply or meeting rate for it.
+
+Rules:
+- Show the working: what you counted, how many posts, which dates. Put the full evidence in the Signals and Leads Evidence columns and in the Slack post.
+- Say "about" for anything worked out from rounded counts like "12.4K". Never round up to make a point.
+- In the message, use one evidence line, written about them and kept simple. Save the method for Slack.
+- If their own numbers don't back the idea, change the idea. That's the point of looking.
+
 ## Channel choice
 - **Email:** first choice when we have a work email. Best for marketing heads at mid to large brands.
 - **LinkedIn DM:** when there's no email, or the person was active on LinkedIn in the last 30 days. Keep it shorter than email. If they haven't been active in 90 days, use email or a warm intro instead.
@@ -93,15 +107,25 @@ Rules for a buying group:
 - If anyone replies, stop everything else at that company and hand the thread to Rishi.
 - Up to 4 people per company. More looks like spam.
 
+## Who we are, in a message
+Every first message says what TabSpace does and how we close the gap. The gap: brands need far more content than their teams and budgets can make. We close it two ways: our AI studio makes the content for them, and our platform helps their team brief, approve and adapt it into every size, language and market.
+
+Use one of these, matched to the role, then add the proof point:
+- Email, director or founder: "We're TabSpace. Most brands need far more content than their team and budget can make. We close that gap two ways: our AI studio makes the work for you, and our platform helps your team brief, approve and adapt it into every format and market."
+- Email, manager or content lead: "We're TabSpace. Our AI studio makes the content, and our platform lets your team adapt one approved piece into every size, language and market, so the team keeps up without extra hires."
+- LinkedIn: "We're TabSpace: an AI studio that makes the content, plus a platform that adapts it into every format and market."
+
 ## Message rules
-- Under 100 words for email, under 60 for LinkedIn.
+- Under 140 words for email, under 80 for LinkedIn.
 - Line 1: the why now, about them, not us.
-- Line 2 to 3: the hook idea.
-- Then one line on TabSpace, with the one proof point from `knowledge/tabspace.md` that fits this lead best.
+- Line 2: the hook idea.
+- Line 3: the evidence line, about their own numbers where we have them.
+- Then who we are and how we close the gap (above), with the one proof point from `knowledge/tabspace.md` that fits this lead best.
 - End with the question: would they like a free content pack built for their brand, walked through in a 30-minute call?
 - Email includes the deck link on its own line: "Our intro deck, if useful: {deck_link}"
 - Subject lines: short, lowercase-ish, about them. Example: "an idea for your jan launch".
 - No prices. No attachments. No "I hope this finds you well". No em dashes.
+- Apply every Active `Message rule` row in Steering. Those are Rishi's standing feedback and they win over this playbook.
 
 ## Example email
 
@@ -109,11 +133,13 @@ Subject: an idea for your jan launch
 
 Hi Jane,
 
-Saw the new menu drop is coming in January. Congrats.
+Saw the new menu drops in January. Congrats.
 
-One idea: a 15-second Reel for each new item, where the dish builds itself layer by layer. Easy to run as a weekly series through the launch.
+One idea: a 15-second Reel for each new item, where the dish builds itself layer by layer, run as a weekly series through the launch.
 
-We're TabSpace, an AI production studio. We recently helped CARSOME put out 90+ videos in 3 months at 60% lower cost.
+Your food-close-up Reels already pull about 3x the views of your other posts this quarter, so the series builds on what your audience watches most.
+
+We're TabSpace. Most brands need far more content than their team and budget can make. We close that gap two ways: our AI studio makes the work for you, and our platform helps your team brief, approve and adapt it into every format and market. We helped CARSOME put out 90+ videos in 3 months at 60% lower cost.
 
 Would a free content pack built for the launch be useful? Happy to walk you through it in 30 minutes.
 
@@ -133,6 +159,7 @@ One post per company, with every draft inside.
 *L-007 · Brand name · Malaysia* · Company 82 (top lead)
 Why now: new menu launch in Jan (link)
 Hook: layer-by-layer Reel series
+Evidence: food close-up Reels averaged about 3x the views of their other posts (14 Reels, Sep to Dec; Instagram link). Category: short-form food video is X (source link).
 
 *C-014 · Primary · Email* · Jane Tan, Head of Marketing · Contact 78 · Priority 64
 jane@brand.com (company site)
@@ -142,5 +169,12 @@ Subject: an idea for your jan launch
 *C-015 · Secondary · LinkedIn* · Amir Lee, Brand Manager · Contact 61 · Priority 50 · goes 3 days after Jane
 > message text
 
-Reply "approve all", "approve C-014", edits for a contact, or "skip C-015" / "skip company".
+Reply in this thread: "approve all", "approve C-014", "skip C-015" / "skip company", or just say what to change.
 ```
+
+## Feedback from Rishi in Slack
+Rishi can change anything from Slack, in plain words. No special format needed.
+- **In a company's thread:** edits for that company. "Make C-014 shorter", "change the hook to X", "less salesy", "use the McDonald's proof". Rewrite, post the new version in the same thread, and keep waiting for approval.
+- **In the channel (not in a thread):** standing feedback for all future drafts. "Never open with congrats", "always mention Remix", "keep LinkedIn under 50 words". Add it to Steering as Type `Message rule`, Status Active, and reply "Saved as a rule: ..." so he can see how you read it.
+- **Repeated edits:** if Rishi makes the same kind of edit twice in threads, ask once in the channel whether to make it a rule.
+- If an instruction is unclear, ask in the thread before rewriting.

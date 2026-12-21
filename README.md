@@ -11,6 +11,7 @@ The agent never sends anything. Emails land in Gmail drafts. LinkedIn DMs and wa
 - `knowledge/learnings.md`: what's working, updated by the agent
 - `config/settings.json`: sheet, Slack channel, deck link, limits
 - `.claude/commands/`: `/run-loop` and `/check-approvals`
+- `prompts/daily-chrome-check.md`: the daily Claude in Chrome prompt, until the agent runs in the desktop app
 - `.claude/settings.json`: blocks Gmail send, reply, forward and trash
 
 ## Setup

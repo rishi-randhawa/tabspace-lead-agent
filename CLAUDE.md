@@ -53,7 +53,7 @@ For each company in Leads, record its industry in Category, then map the team th
 For each company:
 - **Why now:** the signal that makes this the right moment.
 - **Hook:** one sharp, specific content idea for this brand. This is what earns the yes. Every person at the company gets the same core idea, so the team hears one story.
-- **Evidence:** proof the idea is likely to convert, using the playbook's Evidence section. Start with their own numbers: open their Instagram and TikTok and read the public counts on their last 20 to 30 posts to find what already beats their average. Then market numbers from a source you opened, then our own results. No evidence, no draft: change the idea or flag the lead. Record it in the Evidence columns of Signals and Leads.
+- **Evidence:** proof the idea is likely to convert, using the playbook's Evidence section. Start with their own numbers: open their Instagram and TikTok and read the public counts on their last 20 to 30 posts to find what already beats their average. Then market numbers from a source you opened, then our own results. Evidence is preferred, not required: if you find none, draft anyway and note "No evidence found" in Slack. Record it in the Evidence columns of Signals and Leads.
 
 For each contact:
 - **Pitch angle by role,** from the playbook. The director hears about results and budget. A manager hears about getting more out with the same team. A content lead hears about the creative and the speed.
@@ -62,7 +62,7 @@ For each contact:
 - **Sequence:** the primary goes first. Secondaries go `limits.days_between_contacts_same_company` days later, unless Rishi says to send to everyone at once. Don't name colleagues in a message. A light line like "I've also shared this idea with your team" is fine once more than one person has been contacted.
 
 ### 5. Draft
-- Write a message for every contact in Contacts with Status `New`, following the playbook's Message rules: why now, hook, evidence line, who we are and how we close the gap, proof point, ask. Apply every Active `Message rule` in Steering. Add a row to Outreach for each, with the Contact ID, and Status `Waiting for approval`.
+- Write a message for every contact in Contacts with Status `New`, following the playbook's Message rules: why now, hook, evidence line (when we have one), who we are and how we close the gap, proof point, ask. Apply every Active `Message rule` in Steering. Add a row to Outreach for each, with the Contact ID, and Status `Waiting for approval`.
 - Post to Slack **one message per company**, with all its drafts inside, in the format in `knowledge/playbook.md`. Order companies by their highest contact priority. Save the Slack link in each Outreach row.
 
 ### 6. Approve

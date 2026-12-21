@@ -71,7 +71,7 @@ One idea, specific to this brand, tied to the why now. It should be easy to pict
 - Weak: "We can help you make more engaging content."
 
 ## Evidence: why this idea is likely to convert
-Every hook needs evidence. This is what shows the power of the system: we didn't guess, we looked. No evidence, no draft. Pick a different idea or flag the lead in Slack.
+Back every hook with evidence where you can. It shows the power of the system: we didn't guess, we looked. It's preferred, not required. If you can't find any, still draft the message, leave out the evidence line, and say "No evidence found" in the Slack post so Rishi knows.
 
 Three kinds, strongest first. Use the strongest you can get.
 1. **Their own numbers.** Open their Instagram and TikTok and read the public view, like and comment counts on their last 20 to 30 posts. Find the format, topic or style that beats their average, and by how much. Example: "Your topping-bar Reels averaged about 2.5x the views of your other posts over the last 3 months (12 Reels)." Also count how often they post video, and how that changed.
@@ -82,7 +82,7 @@ Rules:
 - Show the working: what you counted, how many posts, which dates. Put the full evidence in the Signals and Leads Evidence columns and in the Slack post.
 - Say "about" for anything worked out from rounded counts like "12.4K". Never round up to make a point.
 - In the message, use one evidence line, written about them and kept simple. Save the method for Slack.
-- If their own numbers don't back the idea, change the idea. That's the point of looking.
+- If their own numbers point to a different idea that's likely to do better, switch to it.
 
 ## Channel choice
 - **Email:** first choice when we have a work email. Best for marketing heads at mid to large brands.
@@ -119,7 +119,7 @@ Use one of these, matched to the role, then add the proof point:
 - Under 140 words for email, under 80 for LinkedIn.
 - Line 1: the why now, about them, not us.
 - Line 2: the hook idea.
-- Line 3: the evidence line, about their own numbers where we have them.
+- Line 3: the evidence line, when we have it. Skip it when we don't.
 - Then who we are and how we close the gap (above), with the one proof point from `knowledge/tabspace.md` that fits this lead best.
 - End with the question: would they like a free content pack built for their brand, walked through in a 30-minute call?
 - Email includes the deck link on its own line: "Our intro deck, if useful: {deck_link}"

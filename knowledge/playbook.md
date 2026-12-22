@@ -115,8 +115,30 @@ Use one of these, matched to the role, then add the proof point:
 - Email, manager or content lead: "We're TabSpace. Our AI studio makes the content, and our platform lets your team adapt one approved piece into every size, language and market, so the team keeps up without extra hires."
 - LinkedIn: "We're TabSpace: an AI studio that makes the content, plus a platform that adapts it into every format and market."
 
+## LinkedIn DM template (Rishi's style, from 22 Dec)
+LinkedIn DMs follow Rishi's own template. They do not use the "Who we are" lines above or a proof point. The goal of the DM is permission to send an email, which also gets us their address.
+
+Rishi's original, for reference:
+> Hi Miranda, congrats on the Yo-Chi opening. I hope you don't mind me reaching out through here. My team had a great idea for a reel series. Our company build content at scale for brands and we have our own content ideation system that aggregates various data points to provide ideas with performance uplift. I'd love to just send the email with information if possible and if you are interested we can then arrange a call for you and your team to learn more about what we do. We are based out of Jakarta but operating regionally.
+
+Always say "We're based in Southeast Asia but work with brands globally." Never Jakarta.
+
+A/B test every DM. Alternate A and B by company in priority order, and give everyone at one company the same version. Write the version in the Outreach `Variant` column.
+
+**Version A (teases the idea):**
+"Hi {first name}, {congrats on their news}. I hope you don't mind me reaching out here. My team had a great idea for {a Reel series / video series for their moment}. {Evidence line, if we have one, e.g. "It builds on your store-opening TikToks, which already pull about 1.9x your average views."} We build content at scale for brands, and we have our own content ideation system that pulls together different data points to find ideas that lift performance. I'd love to send you an email with the details if that's ok. If you like it, we can set up a call for you and your team to learn more about what we do. We're based in Southeast Asia but work with brands globally."
+
+**Version B (names the idea):**
+"Hi {first name}, {congrats on their news}. I hope you don't mind me reaching out here. My team had an idea for you: {the hook in one line}. {Evidence line, if we have one.} We build content at scale for brands, and our own ideation system pulls together different data points to find ideas that lift performance. Could I send you an email with the details? If you like it, we can set up a call for you and your team to learn more. We're based in Southeast Asia but work with brands globally."
+
+Secondaries add "I've also shared this with your team." at the end.
+
+Emails use the same voice: congrats, "I hope you don't mind me reaching out directly", "My team had an idea for you: {hook}", the evidence line, the ideation system line, the Southeast Asia line, then "If you like the idea, I'd love to set up a call for you and your team to learn more about what we do." and the deck link.
+
+When someone says yes to the email, log their address in Contacts (Email source `from reply`) and draft the details email for approval.
+
 ## Message rules
-- Under 140 words for email, under 80 for LinkedIn.
+- Under 160 words for email. LinkedIn follows the template above (about 100 to 130 words).
 - Line 1: the why now, about them, not us.
 - Line 2: the hook idea.
 - Line 3: the evidence line, when we have it. Skip it when we don't.

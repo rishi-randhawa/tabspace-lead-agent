@@ -62,7 +62,7 @@ For each contact:
 - **Sequence:** the primary goes first. Secondaries go `limits.days_between_contacts_same_company` days later, unless Rishi says to send to everyone at once. Don't name colleagues in a message. A light line like "I've also shared this idea with your team" is fine once more than one person has been contacted.
 
 ### 5. Draft
-- Write a message for every contact in Contacts with Status `New`, following the playbook's Message rules: why now, hook, evidence line (when we have one), who we are and how we close the gap, proof point, ask. Apply every Active `Message rule` in Steering. Add a row to Outreach for each, with the Contact ID, and Status `Waiting for approval`.
+- Write a message for every contact in Contacts with Status `New`. LinkedIn DMs use the playbook's LinkedIn DM template with A/B versions; record the version in Outreach `Variant`. Emails follow the playbook's Message rules: why now, hook, evidence line (when we have one), who we are and how we close the gap, proof point, ask. Apply every Active `Message rule` in Steering. Add a row to Outreach for each, with the Contact ID, and Status `Waiting for approval`.
 - Post to Slack **one message per company**, with all its drafts inside, in the format in `knowledge/playbook.md`. Order companies by their highest contact priority. Save the Slack link in each Outreach row.
 
 ### 6. Approve
@@ -90,7 +90,7 @@ Post one short summary in Slack: new companies and contacts by region, average s
 
 ## The sheet
 
-Tabs: Read me, Steering, Signals, Leads, Contacts, Outreach, Results, Signal log (Jul-Dec 2026). New columns were added at the end of tabs (Signals: Evidence. Leads: Notes, Region, Industry tier, Evidence. Contacts: LinkedIn last active. Outreach: Status, Slack link, Contact ID. Results: Contact ID), so read headers by name, not by position. Never delete rows. Never change a header. Append new rows.
+Tabs: Read me, Steering, Signals, Leads, Contacts, Outreach, Results, Signal log (Jul-Dec 2026). New columns were added at the end of tabs (Signals: Evidence. Leads: Notes, Region, Industry tier, Evidence. Contacts: LinkedIn last active. Outreach: Status, Slack link, Contact ID, Variant. Results: Contact ID), so read headers by name, not by position. Never delete rows. Never change a header. Append new rows.
 - Leads are companies. Lead IDs run L-001, L-002 and so on. The Contact name, Role, LinkedIn URL and Email columns in Leads hold the primary contact, so the sales dashboard still works.
 - Contacts are people. Contact IDs run C-001, C-002 and so on. Each has a Lead ID.
 - Outreach and Results rows carry both the Lead ID and the Contact ID.
